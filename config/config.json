@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "herzog-theme-injector-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/herzogThemeInjector/HerzogThemeInjectorApplicationCustomizer.js",
+          "manifest": "./src/extensions/herzogThemeInjector/HerzogThemeInjectorApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HerzogThemeInjectorApplicationCustomizerStrings": "lib/extensions/herzogThemeInjector/loc/{locale}.js"
+  }
+}

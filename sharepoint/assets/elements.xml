@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="HerzogPagesBackgroundColor"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="22f6dfed-b9bd-4f77-9014-6a51698ef128"
+        ClientSideComponentProperties="{}">
+    </CustomAction>
+</Elements>
